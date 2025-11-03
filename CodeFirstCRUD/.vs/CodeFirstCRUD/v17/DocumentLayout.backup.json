@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Migrations\\20251029113504_UpdatedStudentsTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CodeFirstCRUD\\Migrations\\20251029113504_UpdatedStudentsTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\migrations\\20251029113140_createstudentstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\migrations\\20251029113140_createstudentstable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\views\\admin\\addstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\views\\admin\\addstudent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|z:\\semester 03\\asp.net core mvc\\training\\codefirstcrud\\codefirstcrud\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06F87764-220F-4390-AAD6-057BBD5C5D93}|CodeFirstCRUD\\CodeFirstCRUD.csproj|solutionrelative:codefirstcrud\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251029113504_UpdatedStudentsTable.cs",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Migrations\\20251029113504_UpdatedStudentsTable.cs",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Migrations\\20251029113504_UpdatedStudentsTable.cs",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Migrations\\20251029113504_UpdatedStudentsTable.cs",
+              "RelativeToolTip": "CodeFirstCRUD\\Migrations\\20251029113504_UpdatedStudentsTable.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:35:04.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Program.cs",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Program.cs",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Program.cs",
+              "RelativeToolTip": "CodeFirstCRUD\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:23:39.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\appsettings.json",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\appsettings.json",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\appsettings.json",
+              "RelativeToolTip": "CodeFirstCRUD\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-29T11:16:09.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Models\\AppDbContext.cs",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "CodeFirstCRUD\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:09:12.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Controllers\\AdminController.cs",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Controllers\\AdminController.cs*",
+              "RelativeToolTip": "CodeFirstCRUD\\Controllers\\AdminController.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:56:14.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Controllers\\HomeController.cs",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CodeFirstCRUD\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T10:47:08.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Models\\Student.cs",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Models\\Student.cs",
+              "RelativeToolTip": "CodeFirstCRUD\\Models\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:04:12.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251029113140_CreateStudentsTable.cs",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Migrations\\20251029113140_CreateStudentsTable.cs",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Migrations\\20251029113140_CreateStudentsTable.cs",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Migrations\\20251029113140_CreateStudentsTable.cs",
+              "RelativeToolTip": "CodeFirstCRUD\\Migrations\\20251029113140_CreateStudentsTable.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T11:31:41.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "CodeFirstCRUD\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T10:57:55.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddStudent.cshtml",
+              "DocumentMoniker": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Views\\Admin\\AddStudent.cshtml",
+              "RelativeDocumentMoniker": "CodeFirstCRUD\\Views\\Admin\\AddStudent.cshtml",
+              "ToolTip": "Z:\\Semester 03\\ASP.NET CORE MVC\\training\\CodeFirstCRUD\\CodeFirstCRUD\\Views\\Admin\\AddStudent.cshtml",
+              "RelativeToolTip": "CodeFirstCRUD\\Views\\Admin\\AddStudent.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T10:53:38.52Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
